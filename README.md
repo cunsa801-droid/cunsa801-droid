@@ -51,6 +51,6 @@ Escáner de amenazas y asistente forense para Windows con motor heurístico, int
 
 Disponible para oportunidades como **Desarrollador Python / Backend**, **Software Developer Junior** o roles en **Ciberseguridad e IA Aplicada**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
+[![LinkedIn](https://www.linkedin.com/in/miguel-ladino-851897404/)
 [![Portafolio](https://img.shields.io/badge/Web%20KikaiGuard-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://tu-enlace-web.com)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
