@@ -62,5 +62,4 @@ A threat scanner and forensic assistant for Windows featuring a heuristic detect
 Open to opportunities as a **Python / Backend Developer**, **Junior Software Developer**, or roles in **Cybersecurity & Applied AI**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
-[![Portfolio](https://img.shields.io/badge/KikaiGuard%20Web-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://tu-enlace-web.com)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
