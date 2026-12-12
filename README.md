@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Full+Stack+%26+AI+Developer;Software+Engineering+Student+%40+CUN;Building+Cybersecurity+%26+ML+Solutions" alt="Typing SVG" />
+</div>
 
-<!--
-**cunsa801-droid/cunsa801-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```java
+public class [TuNombre] extends FullStackAIDeveloper {
+
+    private final String name      = "Miguel David Ladino Zambrano";
+    private final String location  = "Bogotá, Colombia 🇨🇴";
+    private final String[] focus   = {"Full Stack Development", "Applied AI & ML", "Cybersecurity Forensics"};
+    private final String education = "Ingeniería de Sistemas (CUN) & Tecnico ADSO (SENA)";
+
+    @Override
+    public String toString() {
+        return "Building scalable software, forensic security tools, and machine learning models from scratch.";
+    }
+}
+
+🎓 Education & CertificationsInstitutionCredentialYear🎓 Corporación Unificada Nacional (CUN)Ingeniería de Sistemas (En curso)2025 →🛠️ Servicio Nacional de Aprendizaje (SENA)Tecnólogo en Análisis y Desarrollo de Software2024📊 GitHub Stats🌍 LanguagesLanguageLevel🇪🇸 SpanishNative🇺🇸 EnglishB1 (Intermediate)
