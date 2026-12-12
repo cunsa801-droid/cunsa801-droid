@@ -6,7 +6,7 @@ I build functional software, applied cybersecurity tools, and **Machine Learning
 
 ---
 
-### 🛡️ Featured Project: [KikaiGuard 2.0 & Kiki AI](https://github.com/tu-usuario/KikaiGuard)
+### 🛡️ Featured Project: [KikaiGuard 2.0 & Kiki AI](https://github.com/cunsa801-droid/KikaiGuard-2.0-Kiki-AI)
 
 A threat scanner and forensic assistant for Windows featuring a heuristic detection engine, embedded artificial intelligence, and physical **Arduino** integration:
 
