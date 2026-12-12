@@ -1,28 +1,3 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Full+Stack+%26+AI+Developer;Software+Engineering+Student+%40+CUN;Building+Cybersecurity+%26+ML+Solutions" alt="Typing SVG" />
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```java
-public class Miguel Ladino extends FullStackAIDeveloper {
-
-    private final String name      = "Miguel David Ladino Zambrano";
-    private final String location  = "Bogotá, Colombia 🇨🇴";
-    private final String[] focus   = {"Full Stack Development", "Applied AI & ML", "Cybersecurity Forensics"};
-    private final String education = "Ingeniería de Sistemas (CUN) & Tecnico ADSO (SENA)";
-
-    @Override
-    public String toString() {
-        return "Building scalable software, forensic security tools, and machine learning models from scratch.";
-    }
-}
-
-
-
-
 # Hola, soy [Tu Nombre] 👋
 
 ### Software & AI Developer | Estudiante de Ingeniería de Sistemas (CUN) & Tecnólogo en Desarrollo de Software (SENA)
@@ -79,12 +54,3 @@ Disponible para oportunidades como **Desarrollador Python / Backend**, **Softwar
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
 [![Portafolio](https://img.shields.io/badge/Web%20KikaiGuard-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://tu-enlace-web.com)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@gmail.com)
-
-
-
-
-
-
-
-
-ç
