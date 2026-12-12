@@ -7,7 +7,7 @@
 ## 👨‍💻 About Me
 
 ```java
-public class [TuNombre] extends FullStackAIDeveloper {
+public class Miguel Ladino extends FullStackAIDeveloper {
 
     private final String name      = "Miguel David Ladino Zambrano";
     private final String location  = "Bogotá, Colombia 🇨🇴";
