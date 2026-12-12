@@ -46,10 +46,16 @@ A threat scanner and forensic assistant for Windows featuring a heuristic detect
 * **Continuous Growth:** Combining hands-on software development training from **SENA** with a **Systems Engineering** degree at **CUN**.
 
 ---
-🌍 Languages
-Language       Level
-🇪🇸 Spanish     Native
-🇺🇸 EnglishB1  (Intermediate)
+
+### 🌍 Languages
+
+| Language | Level |
+| :--- | :--- |
+| 🇪🇸 Spanish | Native |
+| 🇺🇸 English | B1 (Intermediate — In Progress) |
+| 🇯🇵 Japanese | JLPT N5 (In Progress) |
+
+---
 
 ### 📫 Let's Connect
 
